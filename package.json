@@ -1,0 +1,59 @@
+{
+  "name": "aetherdraw-overlay",
+  "version": "1.0.0",
+  "description": "Standalone Electron overlay wrapper for AetherDraw — transparent, always-on-top raid planning for FFXIV",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron main.js",
+    "build": "electron-builder --win portable"
+  },
+  "keywords": [
+    "electron",
+    "overlay",
+    "ffxiv",
+    "final-fantasy-xiv",
+    "aetherdraw",
+    "raid-planning",
+    "transparent-window",
+    "always-on-top",
+    "dalamud",
+    "whiteboard",
+    "portable"
+  ],
+  "author": "rail2025",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rail2025/aetherdraw-overlay"
+  },
+  "homepage": "https://aetherdraw.me",
+  "bugs": {
+    "url": "https://github.com/rail2025/aetherdraw-overlay/issues"
+  },
+  "license": "AGPL-3.0-or-later",
+  "devDependencies": {
+    "electron": "^43.3.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.aetherdraw.overlay",
+    "productName": "AetherDraw Overlay",
+    "asar": true,
+    "files": [
+      "main.js",
+      "preload.js",
+      "ui.js",
+      "ui.css",
+      "node_modules/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    }
+  }
+}
