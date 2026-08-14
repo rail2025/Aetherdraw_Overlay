@@ -1,146 +1,40 @@
-PROPRIETARY SOFTWARE LICENSE
+Aetherdraw_Overlay — Proprietary License
 
 Copyright (c) 2026 rail2025. All rights reserved.
 
-This Proprietary Software License ("License") governs the use, reproduction, modification, and distribution of Aetherdraw, Aetherdraw_Overlay, and any other software or source code identified as proprietary by rail2025 ("Owner").
+Aetherdraw_Overlay is proprietary software created by rail2025.
 
-Aetherdraw and Aetherdraw_Overlay are proprietary software projects owned and developed by rail2025.
+Permission
 
-These projects are not open-source software and are not released under an OSI-approved open-source license.
+You may view the source code for personal reference and evaluation.
 
-1. Ownership
+You may run an official, unmodified release of Aetherdraw_Overlay for personal use.
 
-All original source code, software architecture, application logic, original artwork, documentation, configuration, and other materials created by rail2025 and included in Aetherdraw or Aetherdraw_Overlay ("Software") remain the exclusive property of the Owner.
-
-This License does not transfer ownership of the Software to any user.
-
-The publication of the Software on GitHub does not constitute a transfer of ownership or a general grant of rights.
-
-2. Permitted Use
-
-Subject to the terms of this License, users may:
-
-View the publicly available source code.
-Clone or download the repository for personal inspection.
-Run an official, unmodified release of the Software for personal, non-commercial purposes.
-Use Aetherdraw_Overlay to access and display the Aetherdraw service for its intended purpose.
-
-These permissions apply only to the extent that the applicable use does not violate any third-party software, service, game, or platform terms.
-
-3. Restrictions
+Restrictions
 
 Without prior written permission from rail2025, you may not:
 
-Copy, reproduce, or redistribute the source code.
-Publish or distribute modified versions of the Software.
-Create derivative works based on the Software.
-Incorporate any substantial portion of the Software into another project.
-Use the Software as the basis for a competing application or service.
-Redistribute compiled or packaged versions of modified Software.
-Sell, sublicense, rent, lease, or commercially exploit the Software.
-Offer the Software or a modified version of it as a paid service.
-Use the Software's source code, architecture, or substantial portions thereof to create a substantially similar competing product.
-Remove, modify, or obscure copyright, proprietary, or license notices.
-Represent a modified, forked, or derivative version as an official release of Aetherdraw or Aetherdraw_Overlay.
-Use the names Aetherdraw, Aetherdraw_Overlay, or rail2025 in a manner that falsely implies official endorsement, authorship, or affiliation.
-4. GitHub Forks
+Redistribute copies of the source code.
+Publish or distribute modified copies of the source code.
+Include the source code in another project or application.
+Sell or commercially distribute copies or modified versions of the Software.
+Represent a modified or redistributed version as an official Aetherdraw_Overlay release.
+Independent Implementations
 
-The repositories may be publicly hosted on GitHub.
+This License does not prevent anyone from independently creating their own software that provides similar functionality.
 
-GitHub may provide technical functionality allowing users to fork, clone, download, or otherwise interact with the repositories. Such functionality does not constitute permission from the Owner to modify, redistribute, or commercially exploit the Software.
+This License only restricts use of the copyrighted source code and other original materials belonging to rail2025.
 
-A GitHub fork does not grant the fork owner any additional copyright or licensing rights.
+Third-Party Software
 
-5. Official Releases
+Aetherdraw_Overlay is an Electron wrapper for Aetherdraw.
 
-Only releases published or authorized by rail2025 may be represented as official releases of Aetherdraw or Aetherdraw_Overlay.
+This License does not grant any rights to third-party software, trademarks, or intellectual property, including Final Fantasy XIV, Square Enix, Electron, or third-party dependencies. Such materials remain subject to their respective licenses and terms.
 
-Modified builds, unofficial forks, and derivative works must not be represented as official software.
-
-6. Commercial Use
-
-Commercial use of the Software requires a separate written license from the Owner.
-
-Commercial use includes, without limitation:
-
-Selling the Software or a modified version.
-Incorporating the Software into a paid product.
-Offering the Software as part of a paid service.
-Using substantial portions of the source code in a commercial application.
-Providing hosted or subscription-based functionality substantially derived from Aetherdraw.
-Monetizing a derivative or substantially similar implementation of the Software.
-
-Commercial licensing may be granted at the sole discretion of rail2025.
-
-7. Aetherdraw and Aetherdraw_Overlay
-
-Aetherdraw and Aetherdraw_Overlay are related but distinct components of the Owner's software ecosystem.
-
-Aetherdraw refers to the Owner's application and associated services, including its original source code, application logic, interface, and other proprietary materials.
-
-Aetherdraw_Overlay refers to the Electron-based application that provides an overlay interface for accessing Aetherdraw, including its original source code and implementation.
-
-The proprietary status of one project does not grant permission to copy, modify, or redistribute the other.
-
-8. Third-Party Software and Intellectual Property
-
-This License applies only to intellectual property owned by rail2025.
-
-Nothing in this License grants ownership of or rights to third-party intellectual property, including but not limited to:
-
-Final Fantasy XIV;
-Square Enix trademarks, copyrights, and game assets;
-Electron and its associated components;
-Third-party libraries and dependencies;
-Third-party fonts, artwork, icons, or other assets;
-External websites, APIs, or services.
-
-Third-party components remain subject to their respective licenses and terms.
-
-Aetherdraw and Aetherdraw_Overlay do not claim ownership of Final Fantasy XIV or any other third-party intellectual property.
-
-9. No Affiliation With Square Enix
-
-Aetherdraw and Aetherdraw_Overlay are independent projects.
-
-Nothing in this License grants permission to represent either project as being created, endorsed, sponsored, or officially supported by Square Enix or the developers or publishers of Final Fantasy XIV.
-
-10. Contributions
-
-Unless otherwise agreed in writing, contributions submitted to Aetherdraw or Aetherdraw_Overlay may be incorporated into the Software and used, modified, reproduced, and distributed by rail2025.
-
-By submitting a contribution, you represent that you have the necessary rights to submit it and grant the Owner sufficient rights to use that contribution within the project.
-
-11. Termination
-
-Any rights granted by this License automatically terminate if you violate its terms.
-
-Upon termination, you must cease all unauthorized use, reproduction, modification, and distribution of the Software.
-
-Termination does not limit any other rights or remedies available to the Owner.
-
-12. Disclaimer of Warranty
-
-THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED.
-
-TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE OWNER DISCLAIMS ALL WARRANTIES, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
-
-13. Limitation of Liability
-
-TO THE MAXIMUM EXTENT PERMITTED BY LAW, RAIL2025 SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR OTHER DAMAGES ARISING FROM OR RELATED TO THE USE OF AETHERDRAW, AETHERDRAW_OVERLAY, OR ANY ASSOCIATED SOFTWARE.
-
-14. Reservation of Rights
+Ownership
 
 All rights not expressly granted by this License are reserved by rail2025.
 
-No rights are granted by implication, estoppel, or otherwise.
-
-15. Contact and Licensing
-
-Owner: rail2025
-Projects: Aetherdraw / Aetherdraw_Overlay
-Copyright: © 2026 rail2025. All rights reserved.
-
-Requests for permission to modify, redistribute, fork, commercially use, or otherwise license the Software should be directed to rail2025 through the project's GitHub repository.
+The public availability of this repository on GitHub does not make Aetherdraw_Overlay open-source software.
 
 Copyright (c) 2026 rail2025. All rights reserved.
