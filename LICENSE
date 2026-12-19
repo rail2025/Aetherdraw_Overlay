@@ -14,9 +14,9 @@ Restrictions
 
 Without prior written permission from rail2025, you may not:
 
-Redistribute copies of the source code.
-Publish or distribute modified copies of the source code.
-Include the source code in another project or application.
+Redistribute copies of the source code or compiled software.
+Publish or distribute modified copies of the source code or software.
+Include the source code or other original materials in another project or application.
 Sell or commercially distribute copies or modified versions of the Software.
 Represent a modified or redistributed version as an official Aetherdraw_Overlay release.
 Independent Implementations
@@ -30,6 +30,10 @@ Third-Party Software
 Aetherdraw_Overlay is an Electron wrapper for Aetherdraw.
 
 This License does not grant any rights to third-party software, trademarks, or intellectual property, including Final Fantasy XIV, Square Enix, Electron, or third-party dependencies. Such materials remain subject to their respective licenses and terms.
+
+Aetherdraw_Overlay is provided "AS IS", without warranties of any kind, express or implied.
+
+rail2025 is not responsible for damages or issues arising from the use of this Software, to the maximum extent permitted by applicable law.
 
 Ownership
 
